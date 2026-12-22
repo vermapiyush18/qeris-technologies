@@ -1,0 +1,43 @@
+{
+  "name": "company-website-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Premium technology services website and business management platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace @company/web",
+    "dev:worker": "npm run dev --workspace @company/worker",
+    "db:migrate:local": "npm run db:migrate:local --workspace @company/worker",
+    "db:migrate:remote": "npm run db:migrate:remote --workspace @company/worker",
+    "db:seed:local": "npm run db:seed:local --workspace @company/worker",
+    "seed:sql": "node scripts/generate-seed-sql.mjs",
+    "posters": "node scripts/generate-posters.mjs",
+    "admin:provision": "node scripts/admin-provision.mjs",
+    "typecheck": "npm run typecheck --workspace @company/shared && npm run typecheck --workspace @company/worker && npm run typecheck --workspace @company/web",
+    "lint": "npm run lint --workspace @company/web && npm run typecheck --workspace @company/worker && npm run typecheck --workspace @company/shared",
+    "build": "npm run typecheck --workspace @company/shared && npm run typecheck --workspace @company/worker && npm run build --workspace @company/web",
+    "test:unit": "vitest run --config vitest.config.ts",
+    "test:e2e": "playwright test --config playwright.config.ts",
+    "test:visual": "playwright test --config playwright.config.ts --grep @visual",
+    "test:a11y": "playwright test --config playwright.config.ts --grep @a11y",
+    "test:all": "npm run typecheck && npm run lint && npm run test:unit && npm run build"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@cloudflare/vitest-pool-workers": "^0.23.0",
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.15.30",
+    "eslint": "^9.39.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^4.1.12",
+    "wrangler": "4.177.0"
+  }
+}
