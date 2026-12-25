@@ -1,0 +1,972 @@
+[
+  {
+    "id": "svc-ai-machine-learning",
+    "slug": "ai-machine-learning",
+    "name": "AI & Machine Learning",
+    "tagline": "Models that answer a defined question",
+    "summary": "Machine learning systems built around a specific decision, with evaluated accuracy, visible failure modes and a usable interface.",
+    "intro": "We build machine learning features where the task is explicit: classify, rank, extract or predict. Work begins with the data you actually have, a measurable baseline and a definition of what a wrong answer costs. Models are evaluated against held-out data and shipped behind an interface your team can inspect and operate.",
+    "problems": [
+      {
+        "title": "A model with no clear task",
+        "body": "Teams start with model choice before defining the decision, the input data or the acceptable error rate."
+      },
+      {
+        "title": "Accuracy claims without evaluation",
+        "body": "Demo results on a few examples are presented as production performance, with no held-out test set or failure analysis."
+      },
+      {
+        "title": "No path from notebook to use",
+        "body": "Experiments stay in notebooks without an API, monitoring or a workflow for retraining when data changes."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Task and baseline first",
+        "body": "We frame the decision, assemble a labelled evaluation set and record a simple baseline before training a model."
+      },
+      {
+        "title": "Measured evaluation",
+        "body": "Every candidate is scored on held-out data with metrics tied to the task, and errors are reviewed by category."
+      },
+      {
+        "title": "Operable inference service",
+        "body": "The model ships behind a documented API with input validation, latency budgets, logging and a rollback path."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Applied model development",
+        "body": "Classification, regression, ranking and extraction models trained and evaluated on your data."
+      },
+      {
+        "title": "Retrieval and search",
+        "body": "Embedding-based retrieval and grounded answering with citations back to source documents."
+      },
+      {
+        "title": "Evaluation harnesses",
+        "body": "Repeatable test sets, per-category error reports and regression checks for each model version."
+      },
+      {
+        "title": "Inference APIs",
+        "body": "Typed request and response contracts, batching, timeouts and cost controls around model calls."
+      }
+    ],
+    "technologies": [
+      "Python",
+      "PyTorch",
+      "scikit-learn",
+      "ONNX",
+      "TypeScript",
+      "Cloudflare Workers AI"
+    ],
+    "approach": [
+      {
+        "title": "Frame the decision",
+        "body": "Agree on the input, output, user and cost of mistakes before touching a model."
+      },
+      {
+        "title": "Prepare and audit data",
+        "body": "Check coverage, label quality and leakage; build a held-out evaluation set."
+      },
+      {
+        "title": "Train and compare",
+        "body": "Iterate against the baseline and review errors by category, not only aggregate scores."
+      },
+      {
+        "title": "Deploy and monitor",
+        "body": "Serve behind a validated API, log inputs and outputs within privacy limits, and watch drift."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can you work with a small dataset?",
+        "answer": "Yes, but the approach changes. With limited labels we use simpler models, cross-validation, or a pretrained model with a small evaluated adapter."
+      },
+      {
+        "question": "Do you guarantee accuracy figures?",
+        "answer": "No. We report measured results on a held-out set and describe the failure cases. Production performance always depends on how closely live data matches that set."
+      },
+      {
+        "question": "Where does the model run?",
+        "answer": "Depending on latency, cost and data rules, inference can run in your cloud account, at the edge or through a hosted provider with a documented data agreement."
+      }
+    ],
+    "animationKey": "neural-network",
+    "sortOrder": 10,
+    "status": "published"
+  },
+  {
+    "id": "svc-web-development",
+    "slug": "web-development",
+    "name": "Website Development",
+    "tagline": "Fast, accessible websites with a clear structure",
+    "summary": "Server-rendered marketing and content websites with strong Core Web Vitals, structured content and an editing workflow your team can use.",
+    "intro": "We design and build websites that load quickly, read clearly on every screen size and can be updated without a developer. Pages are composed from a small set of components, content is modelled before templates are written, and every release is checked for accessibility, performance and search metadata.",
+    "problems": [
+      {
+        "title": "Slow, fragile page builders",
+        "body": "Heavy plugins and unmanaged scripts push pages past acceptable loading budgets and break on updates."
+      },
+      {
+        "title": "Content trapped with developers",
+        "body": "Every text change becomes a ticket because pages are hard-coded without a content model or editing interface."
+      },
+      {
+        "title": "Inconsistent pages and metadata",
+        "body": "Duplicate headings, missing descriptions and inaccessible forms accumulate without shared components."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Component-led design system",
+        "body": "A small set of typed, accessible components defines spacing, type and behaviour across pages."
+      },
+      {
+        "title": "Structured content and editing",
+        "body": "Content types are modelled up front and exposed through an admin interface or headless CMS."
+      },
+      {
+        "title": "Performance and SEO checks",
+        "body": "Budgets for JavaScript, images and layout stability are verified in CI and before launch."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Server-rendered sites",
+        "body": "Next.js and React with streaming server rendering, route-level metadata and short revalidation."
+      },
+      {
+        "title": "Design systems",
+        "body": "Reusable components, design tokens and documented usage for light and dark themes."
+      },
+      {
+        "title": "Content architecture",
+        "body": "Page models, URLs, redirects, sitemaps and structured data planned before build."
+      },
+      {
+        "title": "Measurement",
+        "body": "Core Web Vitals, Lighthouse budgets and accessibility checks in the release process."
+      }
+    ],
+    "technologies": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Cloudflare",
+      "Vercel"
+    ],
+    "approach": [
+      {
+        "title": "Map content and routes",
+        "body": "List every page type, its content fields and its place in navigation."
+      },
+      {
+        "title": "Build the system",
+        "body": "Create tokens, components and page templates with accessibility built in."
+      },
+      {
+        "title": "Connect the editor",
+        "body": "Wire content sources and preview so non-technical edits are safe."
+      },
+      {
+        "title": "Verify and launch",
+        "body": "Run accessibility, performance and SEO checks, then document operations."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do you redesign existing sites or build new ones?",
+        "answer": "Both. Existing sites are audited first so we keep what works and replace only the parts that cause problems."
+      },
+      {
+        "question": "Who hosts the finished site?",
+        "answer": "Static and server-rendered sites can be hosted on Vercel, Cloudflare or your preferred provider. Handover includes environment and deployment documentation."
+      },
+      {
+        "question": "Can my team edit pages later?",
+        "answer": "Yes. Editable content is defined as structured fields, and we provide an admin interface or connect your preferred headless CMS."
+      }
+    ],
+    "animationKey": "digital-structure",
+    "sortOrder": 20,
+    "status": "published"
+  },
+  {
+    "id": "svc-mobile-app-development",
+    "slug": "mobile-app-development",
+    "name": "Mobile App Development",
+    "tagline": "Native-quality apps with a careful touch model",
+    "summary": "Cross-platform and native mobile applications with clear navigation, offline behaviour and a release process that can be tested.",
+    "intro": "We build mobile apps that feel responsive under a thumb, survive poor networks and can be released without surprises. Interaction details — touch targets, transitions, empty states and error recovery — are designed before implementation, and both platforms are tested on real devices.",
+    "problems": [
+      {
+        "title": "Apps that ignore platform conventions",
+        "body": "Back gestures, safe areas and keyboard handling break when an app treats mobile as a small desktop."
+      },
+      {
+        "title": "Poor network behaviour",
+        "body": "Screens fail blank when the connection drops because loading, caching and retry states were never designed."
+      },
+      {
+        "title": "Painful release cycles",
+        "body": "Manual signing, untested builds and missing crash reporting slow every update."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Interaction design before code",
+        "body": "We specify navigation, touch targets, loading, empty and error states screen by screen."
+      },
+      {
+        "title": "Offline-aware data layer",
+        "body": "Local caching, optimistic updates and retry rules keep the app usable on weak connections."
+      },
+      {
+        "title": "Repeatable releases",
+        "body": "Automated build pipelines, versioning and crash reporting make updates routine."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Cross-platform apps",
+        "body": "React Native and Expo apps sharing types and business logic with your backend."
+      },
+      {
+        "title": "Native modules",
+        "body": "Platform-specific capabilities integrated behind clean JavaScript interfaces where required."
+      },
+      {
+        "title": "Offline sync",
+        "body": "Local persistence, conflict rules and background refresh for unreliable networks."
+      },
+      {
+        "title": "Store delivery",
+        "body": "Signing, store metadata, staged rollouts and release checklists for iOS and Android."
+      }
+    ],
+    "technologies": [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "Swift",
+      "Kotlin",
+      "Firebase"
+    ],
+    "approach": [
+      {
+        "title": "Define the core journeys",
+        "body": "Identify the few flows that must be excellent and remove the rest from the first release."
+      },
+      {
+        "title": "Prototype on device",
+        "body": "Test navigation and touch targets on real phones before building backend integration."
+      },
+      {
+        "title": "Build with shared contracts",
+        "body": "Share API types and validation between mobile and server so errors surface early."
+      },
+      {
+        "title": "Beta and release",
+        "body": "Distribute through TestFlight and Play testing, collect crash reports, then stage the rollout."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should we build one cross-platform app or two native apps?",
+        "answer": "Cross-platform suits most business apps with standard forms, lists and sync. Heavier media, hardware or platform-specific interaction can justify native modules or separate apps."
+      },
+      {
+        "question": "Do you maintain the app after launch?",
+        "answer": "Yes, under a separate agreement covering OS updates, dependency upgrades and bug fixes."
+      },
+      {
+        "question": "Can the app work offline?",
+        "answer": "Where the data model allows it, we design local storage and sync rules explicitly, including how conflicts are resolved."
+      }
+    ],
+    "animationKey": "mobile-interface",
+    "sortOrder": 30,
+    "status": "published"
+  },
+  {
+    "id": "svc-custom-software-development",
+    "slug": "custom-software-development",
+    "name": "Custom Software Development",
+    "tagline": "Internal tools that fit how the work actually runs",
+    "summary": "Custom web applications and operational systems built as cooperating modules with clear interfaces, permissions and audit trails.",
+    "intro": "Off-the-shelf tools stop fitting when a process becomes central to the business. We build custom software as a set of small modules behind explicit interfaces: authentication, domain logic, background jobs and storage can be tested, replaced and extended independently.",
+    "problems": [
+      {
+        "title": "Spreadsheet processes at the core",
+        "body": "Critical operations depend on copies of spreadsheets with no permissions, history or concurrency control."
+      },
+      {
+        "title": "Monoliths that resist change",
+        "body": "Tightly coupled code means a small workflow change risks breaking unrelated features."
+      },
+      {
+        "title": "Tools nobody can audit",
+        "body": "Actions are not logged, permissions are broad and no one can say who changed a record."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Modular boundaries",
+        "body": "Separate authentication, domain services, jobs and data access behind typed interfaces."
+      },
+      {
+        "title": "Role-based access and audit",
+        "body": "Permissions are enforced on the server and sensitive actions are recorded in an audit log."
+      },
+      {
+        "title": "Explicit data model",
+        "body": "A documented schema with constraints and migrations replaces implicit spreadsheet rules."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Operational web apps",
+        "body": "Dashboards, approval flows, inventory and scheduling tools built around real tasks."
+      },
+      {
+        "title": "Service design",
+        "body": "Typed APIs and module boundaries that keep domain logic testable."
+      },
+      {
+        "title": "Background processing",
+        "body": "Queued jobs, scheduled tasks and retries with visible status."
+      },
+      {
+        "title": "Integration",
+        "body": "APIs, webhooks and file imports connecting existing systems without manual re-entry."
+      }
+    ],
+    "technologies": [
+      "TypeScript",
+      "PostgreSQL",
+      "SQLite",
+      "Cloudflare Workers",
+      "Node.js",
+      "Docker"
+    ],
+    "approach": [
+      {
+        "title": "Model the workflow",
+        "body": "Interview the operators, map exceptions and define the data each step produces."
+      },
+      {
+        "title": "Agree module boundaries",
+        "body": "Split the system into independently testable parts with documented contracts."
+      },
+      {
+        "title": "Deliver thin slices",
+        "body": "Ship one complete workflow end to end before adding adjacent features."
+      },
+      {
+        "title": "Document operations",
+        "body": "Deliver runbooks, backups, monitoring and migration procedures with the code."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can you improve an existing system instead of replacing it?",
+        "answer": "Often yes. We review the current code and data model and propose a staged plan that keeps the system running while parts are replaced."
+      },
+      {
+        "question": "Who owns the code?",
+        "answer": "You do. Source code, migrations and deployment configuration are delivered in your repository with documentation."
+      },
+      {
+        "question": "How do you handle data migration?",
+        "answer": "We profile existing data, write repeatable import scripts, run trial migrations and reconcile counts before switching over."
+      }
+    ],
+    "animationKey": "system-modules",
+    "sortOrder": 40,
+    "status": "published"
+  },
+  {
+    "id": "svc-workflow-automation",
+    "slug": "workflow-automation",
+    "name": "Workflow Automation",
+    "tagline": "Automations that show their decisions",
+    "summary": "Document and operations workflows automated with clear rules, human approval points, retries and a visible history for every run.",
+    "intro": "Automation saves time only when people trust it. We turn repetitive operational steps into explicit workflows with validation gates, branching rules, approvals where judgement is needed, and a log that shows exactly what happened on each run.",
+    "problems": [
+      {
+        "title": "Manual handoffs",
+        "body": "Requests move between inboxes and spreadsheets with no owner, status or deadline."
+      },
+      {
+        "title": "Silent failures",
+        "body": "Scripts stop halfway through without alerting anyone, leaving records inconsistent."
+      },
+      {
+        "title": "Rules held by one person",
+        "body": "Exceptions and approval rules live in someone's head rather than in a readable process."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Map rules and exceptions",
+        "body": "Document every branch, threshold and approval explicitly before automating."
+      },
+      {
+        "title": "Human-in-the-loop gates",
+        "body": "Risky steps pause for an approver while routine steps proceed automatically."
+      },
+      {
+        "title": "Observable runs",
+        "body": "Each run records inputs, decisions, outputs and retries so failures can be traced."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Process mapping",
+        "body": "Workshops that turn informal steps into a clear decision tree with owners."
+      },
+      {
+        "title": "Rule engines",
+        "body": "Versioned rules for routing, validation and escalation, testable before release."
+      },
+      {
+        "title": "Approval interfaces",
+        "body": "Queues where staff review flagged items with the context needed to decide."
+      },
+      {
+        "title": "Integrations and retries",
+        "body": "Idempotent calls to email, CRM, billing and storage APIs with retry and alerting."
+      }
+    ],
+    "technologies": [
+      "TypeScript",
+      "Cloudflare Workers",
+      "Queues",
+      "Webhooks",
+      "REST APIs",
+      "SQLite"
+    ],
+    "approach": [
+      {
+        "title": "Shadow the current process",
+        "body": "Observe real runs and list the exceptions, not just the documented happy path."
+      },
+      {
+        "title": "Automate one branch",
+        "body": "Start with a high-volume, low-risk path and measure time saved and error rate."
+      },
+      {
+        "title": "Add approvals and alerts",
+        "body": "Insert human checkpoints and failure alerts before expanding scope."
+      },
+      {
+        "title": "Hand over tuning",
+        "body": "Provide an admin view of rules and runs so the team can adjust thresholds safely."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do we need to replace our existing tools?",
+        "answer": "Rarely. Most workflows connect the tools you already use through their APIs, with a new layer that coordinates steps and records history."
+      },
+      {
+        "question": "What happens when an automation step fails?",
+        "answer": "The run is marked failed with the step and error class, a retry policy applies where safe, and the responsible person is notified."
+      },
+      {
+        "question": "How are changes to rules tested?",
+        "answer": "Rules are versioned and replayed against sample records before publication, so unexpected branches are caught early."
+      }
+    ],
+    "animationKey": "workflow-routing",
+    "sortOrder": 50,
+    "status": "published"
+  },
+  {
+    "id": "svc-ecommerce-development",
+    "slug": "ecommerce-development",
+    "name": "E-commerce Development",
+    "tagline": "Storefronts where product and order data agree",
+    "summary": "Online stores and product catalogues with consistent inventory, checkout integrations and dependable order records.",
+    "intro": "An online store is a data consistency problem as much as a design one. We build storefronts where product information, inventory and orders stay aligned, checkout hands off to a payment provider you control, and every order is recorded with the same line items the customer saw.",
+    "problems": [
+      {
+        "title": "Overselling and stale stock",
+        "body": "Inventory counts drift between the storefront, warehouse and payment provider during peak orders."
+      },
+      {
+        "title": "Slow, cluttered product pages",
+        "body": "Image-heavy templates and third-party scripts make browsing and checkout slow on mobile networks."
+      },
+      {
+        "title": "Order data trapped in one tool",
+        "body": "Orders cannot be reconciled with accounting or fulfilment because records differ between systems."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Single inventory source",
+        "body": "Stock reservations and releases are recorded atomically so the storefront reflects available quantity."
+      },
+      {
+        "title": "Fast catalogue pages",
+        "body": "Server-rendered product pages, responsive images and minimal client JavaScript."
+      },
+      {
+        "title": "Reconciled order records",
+        "body": "Orders store line items, prices and tax snapshots that match the payment confirmation."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Storefront development",
+        "body": "Product listing, search, filters, variants and cart built for speed on mobile."
+      },
+      {
+        "title": "Checkout integration",
+        "body": "Hosted checkout providers connected without storing card data on your servers."
+      },
+      {
+        "title": "Inventory and orders",
+        "body": "Reservation logic, order lifecycle states and fulfilment hooks."
+      },
+      {
+        "title": "Catalogue operations",
+        "body": "Admin tools for products, variants, pricing and stock adjustments with history."
+      }
+    ],
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Stripe",
+      "Razorpay",
+      "Shopify",
+      "Cloudflare"
+    ],
+    "approach": [
+      {
+        "title": "Model catalogue and variants",
+        "body": "Define products, options, pricing and tax rules before building pages."
+      },
+      {
+        "title": "Design the order lifecycle",
+        "body": "Specify states from cart to fulfilment, including cancellations and refunds."
+      },
+      {
+        "title": "Integrate payments safely",
+        "body": "Use hosted checkout and webhooks so card data never touches your servers."
+      },
+      {
+        "title": "Test peak paths",
+        "body": "Run concurrency tests on limited stock and verify reconciliation reports."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which payment providers do you work with?",
+        "answer": "We integrate hosted checkout providers such as Stripe, Razorpay or PayPal depending on your markets. We do not store card details on your infrastructure."
+      },
+      {
+        "question": "Can you migrate an existing store?",
+        "answer": "Yes. Products, variants, customers and historical orders can be migrated with trial runs and count reconciliation before cutover."
+      },
+      {
+        "question": "Do you build marketplaces?",
+        "answer": "Multi-vendor payouts and dispute handling are a separate project with additional compliance requirements; we can scope that explicitly if needed."
+      }
+    ],
+    "animationKey": "order-flow",
+    "sortOrder": 60,
+    "status": "published"
+  },
+  {
+    "id": "svc-data-analytics-bi",
+    "slug": "data-analytics-bi",
+    "name": "Data Analytics & BI",
+    "tagline": "Dashboards that trace back to raw records",
+    "summary": "Data pipelines and dashboards that turn raw operational records into reviewed metrics with clear definitions and traceable calculations.",
+    "intro": "A dashboard is only useful if people trust its numbers. We define each metric once, build pipelines that clean and reconcile source records, and present trends with the context needed to interpret them — including data gaps and definitions.",
+    "problems": [
+      {
+        "title": "Conflicting numbers",
+        "body": "Sales, finance and operations report different totals because each team calculates metrics separately."
+      },
+      {
+        "title": "Exports and manual spreadsheets",
+        "body": "Reports are assembled by hand each week, delaying decisions and inviting errors."
+      },
+      {
+        "title": "Dashboards without definitions",
+        "body": "Charts show movement but no one can explain how a figure was calculated or why it changed."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "A shared metric layer",
+        "body": "Each metric has one definition, owner, source and refresh cadence documented in a catalogue."
+      },
+      {
+        "title": "Automated pipelines",
+        "body": "Scheduled extraction, cleaning and loading with validation checks and failure alerts."
+      },
+      {
+        "title": "Readable visualisation",
+        "body": "Charts chosen for the question, annotated with definitions, comparisons and known gaps."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Data modelling",
+        "body": "Star schemas and aggregate tables sized for the questions the business actually asks."
+      },
+      {
+        "title": "ETL and validation",
+        "body": "Scheduled pipelines with schema checks, deduplication and reconciliation counts."
+      },
+      {
+        "title": "Dashboards",
+        "body": "Operational and executive dashboards with filters, drill-downs and exportable tables."
+      },
+      {
+        "title": "Metric governance",
+        "body": "A written metric catalogue so teams share the same definitions."
+      }
+    ],
+    "technologies": [
+      "SQL",
+      "Python",
+      "dbt",
+      "PostgreSQL",
+      "BigQuery",
+      "Metabase"
+    ],
+    "approach": [
+      {
+        "title": "Interview decision makers",
+        "body": "Find the decisions the data should support and the actions that follow."
+      },
+      {
+        "title": "Audit source data",
+        "body": "Profile tables for missing values, duplicates and mismatched identifiers."
+      },
+      {
+        "title": "Build the metric layer",
+        "body": "Define metrics in code with tests and reconcile totals against source systems."
+      },
+      {
+        "title": "Ship and review dashboards",
+        "body": "Release a small set of trusted views, then expand after user feedback."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can you work with spreadsheets as a source?",
+        "answer": "Yes, as a temporary source. We import them with validation and move the input to a controlled system where it makes sense."
+      },
+      {
+        "question": "Do we need a data warehouse?",
+        "answer": "Not always. Small data volumes can be served from a read replica or analytics schema. We recommend a warehouse only when volume or source count requires it."
+      },
+      {
+        "question": "How do you verify dashboard numbers?",
+        "answer": "Pipeline tests check row counts and key totals, and each release reconciles selected metrics against the source system with documented differences."
+      }
+    ],
+    "animationKey": "data-insight",
+    "sortOrder": 70,
+    "status": "published"
+  },
+  {
+    "id": "svc-ui-ux-design",
+    "slug": "ui-ux-design",
+    "name": "UI/UX Design",
+    "tagline": "Interfaces organised around the task",
+    "summary": "Product and interface design that starts from user tasks, produces tested prototypes and ends in a documented component system.",
+    "intro": "Good interface design removes decisions, not features. We map the tasks people complete, sketch and test layouts with real content, then hand over a structured design system that engineers can implement without guesswork.",
+    "problems": [
+      {
+        "title": "Interfaces built from screenshots",
+        "body": "Teams copy visual trends without testing whether people can complete the task."
+      },
+      {
+        "title": "Design handoff gaps",
+        "body": "Inconsistent spacing, missing states and unlabelled components cause rework during implementation."
+      },
+      {
+        "title": "No evidence from users",
+        "body": "Layouts are approved by opinion rather than by watching people attempt real tasks."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Task-based structure",
+        "body": "Information architecture and flows follow the sequence people actually use."
+      },
+      {
+        "title": "Tested prototypes",
+        "body": "Clickable prototypes are tested with a handful of representative users before build."
+      },
+      {
+        "title": "Documented components",
+        "body": "Tokens, states, content rules and accessibility notes accompany every component."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "UX research",
+        "body": "Task interviews, usability tests and journey mapping with concise findings."
+      },
+      {
+        "title": "Interface design",
+        "body": "Layout, typography, colour and interaction designed for web and mobile."
+      },
+      {
+        "title": "Design systems",
+        "body": "Reusable component libraries with tokens, states and usage guidance."
+      },
+      {
+        "title": "Accessibility review",
+        "body": "Contrast, keyboard flow, focus order and semantic annotations checked before handoff."
+      }
+    ],
+    "technologies": [
+      "Figma",
+      "Storybook",
+      "Design tokens",
+      "WCAG 2.2",
+      "HTML/CSS",
+      "React"
+    ],
+    "approach": [
+      {
+        "title": "Understand the task",
+        "body": "Observe current behaviour and agree on the primary job of each screen."
+      },
+      {
+        "title": "Sketch variants",
+        "body": "Compare two or three structural options against real content before refining one."
+      },
+      {
+        "title": "Test and revise",
+        "body": "Run task-based tests, record where people hesitate and fix the largest issue first."
+      },
+      {
+        "title": "Hand over the system",
+        "body": "Deliver tokens, components, states and content rules in a shared library."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can you work alongside our existing developers?",
+        "answer": "Yes. We agree on component boundaries and handoff format with the engineering team early, and review implemented screens against the design system."
+      },
+      {
+        "question": "How many user tests are needed?",
+        "answer": "Five to eight participants per round usually expose the main usability problems. We recommend testing the riskiest task first rather than testing every screen."
+      },
+      {
+        "question": "Do you provide Figma files?",
+        "answer": "Yes, together with tokens and implementation notes so designs can be maintained after the project."
+      }
+    ],
+    "animationKey": "layout-composition",
+    "sortOrder": 80,
+    "status": "published"
+  },
+  {
+    "id": "svc-branding-identity",
+    "slug": "branding-identity",
+    "name": "Branding & Identity",
+    "tagline": "A visual and verbal system that stays consistent",
+    "summary": "Identity systems with a clear wordmark, palette, type scale and usage rules that hold up across screens, documents and products.",
+    "intro": "An identity is a set of decisions other people can apply consistently. We define the name treatment, typography, colour relationships and voice, then prove the system on real applications — website headers, documents, social profiles and product screens.",
+    "problems": [
+      {
+        "title": "Logo files without rules",
+        "body": "Different teams use different colours, spacing and type because no usage rules exist."
+      },
+      {
+        "title": "Trend-driven marks that date quickly",
+        "body": "Identity decisions follow fashion rather than the company's actual audience and longevity."
+      },
+      {
+        "title": "No proof on real applications",
+        "body": "A mark looks fine on a presentation slide but fails on small avatars, documents or dark backgrounds."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Clear identity foundations",
+        "body": "Name treatment, mark, palette, typography and spacing defined with rationale."
+      },
+      {
+        "title": "Usage rules",
+        "body": "Minimum sizes, clear space, colour pairings and examples of incorrect use."
+      },
+      {
+        "title": "Applied system",
+        "body": "Templates and tokens for web, documents, social profiles and product UI."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "Wordmark and mark",
+        "body": "Custom lettering or refined typographic treatment with responsive variants."
+      },
+      {
+        "title": "Colour and type systems",
+        "body": "Accessible palette pairs and a type scale tested at small and large sizes."
+      },
+      {
+        "title": "Voice and messaging",
+        "body": "Tone rules and message hierarchy grounded in what the company actually does."
+      },
+      {
+        "title": "Guidelines and assets",
+        "body": "A concise brand guide with exportable assets and design tokens."
+      }
+    ],
+    "technologies": [
+      "Typography",
+      "Colour systems",
+      "Figma",
+      "SVG",
+      "Design tokens",
+      "WCAG 2.2"
+    ],
+    "approach": [
+      {
+        "title": "Audit the current identity",
+        "body": "Review existing materials, audience perception and practical constraints."
+      },
+      {
+        "title": "Develop directions",
+        "body": "Present two distinct directions with rationale, not dozens of logo options."
+      },
+      {
+        "title": "Refine one system",
+        "body": "Develop the chosen direction across colour, type, voice and applications."
+      },
+      {
+        "title": "Document and hand over",
+        "body": "Deliver guidelines, tokens and assets in editable and production formats."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do you register trademarks?",
+        "answer": "No. We design the identity and can coordinate with your legal adviser, who should run availability and trademark checks before final adoption."
+      },
+      {
+        "question": "Can you update our existing brand instead of replacing it?",
+        "answer": "Yes. An evolution keeps recognisable elements and fixes inconsistencies; a full replacement is proposed only when the case is clear."
+      },
+      {
+        "question": "What files do we receive?",
+        "answer": "Editable source files, SVG and raster exports, colour tokens, typography licences and a written usage guide."
+      }
+    ],
+    "animationKey": "identity-formation",
+    "sortOrder": 90,
+    "status": "published"
+  },
+  {
+    "id": "svc-api-cloud-integration",
+    "slug": "api-cloud-integration",
+    "name": "API & Cloud Integration",
+    "tagline": "Services that talk to each other reliably",
+    "summary": "API design, integration services and cloud deployments with typed contracts, authentication, retries and observable failure handling.",
+    "intro": "Systems fail at their boundaries. We design APIs with explicit contracts, connect services through authenticated and retry-safe integration layers, and deploy them on cloud infrastructure with migrations, monitoring and documented rollback.",
+    "problems": [
+      {
+        "title": "Undocumented endpoints",
+        "body": "Integrations depend on informal knowledge and break whenever a field or status code changes."
+      },
+      {
+        "title": "Duplicate and lost writes",
+        "body": "Network timeouts cause repeated records or missing updates because requests are not idempotent."
+      },
+      {
+        "title": "Deployments with no rollback",
+        "body": "Releases are manual and irreversible, with no record of what changed or how to recover."
+      }
+    ],
+    "solutions": [
+      {
+        "title": "Contract-first APIs",
+        "body": "Typed request and response schemas shared by client and server, with versioned changes."
+      },
+      {
+        "title": "Reliable integration layer",
+        "body": "Authentication, idempotency keys, bounded retries and dead-letter handling for failed events."
+      },
+      {
+        "title": "Deployments with guardrails",
+        "body": "Infrastructure as configuration, migrations, health checks and documented rollback steps."
+      }
+    ],
+    "capabilities": [
+      {
+        "title": "REST API design",
+        "body": "Resource modelling, validation, pagination, error envelopes and versioning."
+      },
+      {
+        "title": "Authentication and authorisation",
+        "body": "Token verification, scoped keys and server-side permission checks."
+      },
+      {
+        "title": "Cloud deployment",
+        "body": "Cloudflare Workers, serverless containers or virtual machines with CI/CD."
+      },
+      {
+        "title": "Observability",
+        "body": "Structured logs, request IDs, health checks and alerting on failure classes."
+      }
+    ],
+    "technologies": [
+      "TypeScript",
+      "Cloudflare Workers",
+      "Node.js",
+      "OpenAPI",
+      "OAuth 2.0",
+      "Docker"
+    ],
+    "approach": [
+      {
+        "title": "Map data and boundaries",
+        "body": "List systems, ownership and the direction of each data flow."
+      },
+      {
+        "title": "Define the contract",
+        "body": "Write schemas, error codes and authentication rules before implementation."
+      },
+      {
+        "title": "Build with failure cases",
+        "body": "Implement retries, idempotency and validation, and test each failure mode."
+      },
+      {
+        "title": "Deploy and observe",
+        "body": "Automate deployment, verify health checks and document incident response."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can you integrate with a legacy system that has no API?",
+        "answer": "Sometimes through a database read replica, scheduled file exchange or a small adapter service. We assess stability and security before recommending an approach."
+      },
+      {
+        "question": "Which cloud providers do you work with?",
+        "answer": "Cloudflare Workers, AWS, Google Cloud and Azure, chosen according to your existing accounts, data residency needs and operational capacity."
+      },
+      {
+        "question": "How are breaking API changes handled?",
+        "answer": "New versions are introduced alongside the old one with a documented deprecation window, and consumers are migrated before removal."
+      }
+    ],
+    "animationKey": "api-roundtrip",
+    "sortOrder": 100,
+    "status": "published"
+  }
+]

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="QERIS monogram, monochrome">
+  <path d="M45.34 10.52A25 25 0 1 0 54.49 22.45L45.67 27.88A15 15 0 1 1 37.81 17.63Z" fill="currentColor"/>
+  <path d="M35.4 32.6L44.6 32.2L61 55.2L55.2 61.2L49 55.2Z" fill="currentColor"/>
+  <path d="M43.9 32.2L46.6 32.1L59.6 52.6L58.3 54.4Z" fill="var(--qeris-cut, #0B0E0D)"/>
+  <path d="M8.17 22.57L10.54 18.48L12.9 19.84L10.54 23.94Z" fill="currentColor"/>
+</svg>

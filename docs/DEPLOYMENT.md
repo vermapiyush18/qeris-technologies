@@ -25,9 +25,9 @@ npm run db:migrate:remote                # remote D1 (requires approval)
 # Non-secret vars in apps/worker/wrangler.jsonc:
 # ENVIRONMENT=production, FIREBASE_PROJECT_ID, WEB_ORIGINS, R2_PUBLIC_BASE_URL (optional)
 # Secrets (never in files committed to Git):
+# Non-secret sender/notification addresses are plain vars in apps/worker/wrangler.jsonc
+# (EMAIL_FROM, ADMIN_NOTIFICATION_EMAIL); set them there for the real domain.
 npx wrangler secret put RESEND_API_KEY
-npx wrangler secret put EMAIL_FROM
-npx wrangler secret put ADMIN_NOTIFICATION_EMAIL
 npx wrangler secret put TURNSTILE_SECRET_KEY
 npx wrangler secret put RATE_LIMIT_SALT   # 32+ random characters
 

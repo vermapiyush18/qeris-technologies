@@ -1,4 +1,4 @@
-import type { AnimationKey } from "./animations.js";
+import type { AnimationKey } from "./animations";
 import type {
   ContentStatus,
   EnquiryActivityType,
@@ -6,7 +6,7 @@ import type {
   ProjectType,
   Role,
   UserStatus,
-} from "./validation.js";
+} from "./validation";
 
 export type { AnimationKey };
 export type { ContentStatus, EnquiryActivityType, EnquiryStatus, ProjectType, Role, UserStatus };
@@ -322,11 +322,8 @@ export interface PublicSettings {
   };
 }
 
-export type AdminSettings = PublicSettings & {
-  private: {
-    enquiryNotificationEmail: string;
-  };
-};
+/** Flat dotted-key settings map returned by GET /api/v1/admin/settings. */
+export type AdminSettings = Record<string, unknown>;
 
 export interface MeResponse {
   id: string;

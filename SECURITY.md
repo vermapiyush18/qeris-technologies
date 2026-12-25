@@ -14,7 +14,7 @@ Protect: owner account and admin APIs, enquiry personal data, CMS integrity, R2 
 | Modified user ID / IDOR | Admin endpoints address records by primary key after owner check; user endpoints act only on the `users.id` derived from the verified `firebase_uid`. No endpoint accepts "acting user" parameters. |
 | Brute force / token replay | Firebase manages passwords, rate limiting and token expiry; short-lived ID tokens refreshed by SDK. Worker never stores or logs tokens. Disabled users rejected immediately from D1. |
 | SQL injection | Only D1 prepared statements with `.bind()`; dynamic sort/filter columns are allowlisted, never interpolated from input. |
-| XSS | React escapes all content. Article Markdown renders through `react-markdown` + `remark-gfm` with raw HTML disabled and safe URL transform. External URLs validated `http:`/`https:` server- and client-side. JSON-LD serialization escapes `<`. No `dangerouslySetInnerHTML` except sanitized pre-hydration theme script with static string. |
+| XSS | React escapes all content. Article Markdown renders through `react-markdown` + `remark-gfm` with raw HTML disabled and safe URL transform. External URLs validated `http:`/`https:` server- and client-side. JSON-LD serialization escapes `<`. No `dangerouslySetInnerHTML` is used. |
 | CSRF | Admin APIs authenticate with explicit `Authorization: Bearer` headers (not cookies), so browsers do not attach credentials automatically. Mutating requests also require an `Origin` in `WEB_ORIGINS` when an Origin header is present. Public enquiry accepts CORS from allowlisted origins. |
 | CORS misconfiguration | Explicit allowlist from `WEB_ORIGINS`; no `*` with credentials. Methods/headers limited. |
 | Spam/abuse and rate limits | Honeypot field, minimum fill time, optional Turnstile (server-side siteverify), idempotent submission key, max field lengths and link count, D1-backed limits per HMAC(IP) bucket (5/15 min, 20/24 h → 429 with `Retry-After`); duplicate same email+description window returns 409. Payload cap 64 KiB. |
@@ -25,14 +25,14 @@ Protect: owner account and admin APIs, enquiry personal data, CMS integrity, R2 
 | Secret leakage | `.env*` ignored except `.env.example`; `wrangler secret put` for secrets; Worker error handler returns generic 500 with requestId; no stack traces to clients; test JWKS/private key is explicitly test-only, non-production material. |
 | Clickjacking/headers | Worker and Next set `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `X-Frame-Options: DENY`, `Permissions-Policy` minimal; Next sends a Content-Security-Policy (report-only initially if needed for Firebase/Resend? see limitations). |
 | Dependency risk | Minimal dependencies; lockfile committed; npm audit run; no unmaintained UI kits. Skill installer warnings reviewed below. |
-| Open redirect after sign-in | `next` query param accepted only when it starts with a single `/` and not `//`, then passed to router. |
+| Open redirect after sign-in | `next` query param passed through `safeReturnPath` (`apps/web/src/lib/safe-path.ts`), rejecting absolute URLs, `//`, backslashes (including percent-encoded) and control characters before browser URL normalisation. |
 
 ## Owner provisioning procedure
 
 1. Owner creates their own account via `/sign-in` (Create account tab) with Firebase email/password — or is created in Firebase Console.
 2. Operator gets the Firebase UID (Firebase Console → Authentication → Users, or `/me` after signing in once).
 3. Local: `npm run admin:provision -- --uid <UID> --email <EMAIL> --local`; remote: same with `--remote`.
-4. Script executes parameterized SQL through Wrangler D1, refuses if another owner exists, prints the resulting owner row, and never handles passwords.
+4. Script builds an escaped SQL literal command for `wrangler d1 execute` (UID/email restricted to a strict character allowlist and single-quote escaped), refuses if another owner exists, prints the resulting owner row, and never handles passwords.
 
 No seeded admin credentials, no magic links, no environment allowlist for admin emails (an email allowlist would let whoever controls that email in Firebase sign in, but D1 UID binding is stronger and explicit). Recovery from wrong owner requires operator D1 access and is documented operationally.
 
@@ -40,7 +40,7 @@ No seeded admin credentials, no magic links, no environment allowlist for admin 
 
 - Enquiry data: full name, email, country, required service, description, budget band, optional reference URLs, consent time, status, notes. Used only to respond to the enquiry. Retain until owner deletes/archives; no automatic deletion yet (documented limitation — owner should define retention).
 - Visitor accounts: Firebase UID, email, display name/photo (if set), profile fields. No password hashes in D1.
-- No analytics/tracking cookies; theme preference stored in `localStorage`; Firebase SDK uses its own indexedDB/local storage for session.
+- No analytics/tracking cookies and no stored theme preference (the site is permanently light, with fixed dark basalt instrument surfaces); Firebase SDK uses its own indexedDB/local storage for session.
 - Sub-processors by feature: Cloudflare (Workers/D1/R2), Vercel (web hosting), Google Firebase (auth), Resend (email when configured). Privacy Policy describes them.
 
 ## Email truthfulness

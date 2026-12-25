@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="qeris-metal" x1="7" y1="4" x2="58" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DCC191"/>
+      <stop offset="0.24" stop-color="#B08A52"/>
+      <stop offset="0.46" stop-color="#8C6A3C"/>
+      <stop offset="0.68" stop-color="#4F8E82"/>
+      <stop offset="0.86" stop-color="#7E939D"/>
+      <stop offset="1" stop-color="#DCC191"/>
+    </linearGradient>
+    <linearGradient id="qeris-champagne" x1="34" y1="32" x2="62" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1DDB8"/>
+      <stop offset="0.55" stop-color="#DCC191"/>
+      <stop offset="1" stop-color="#8C6A3C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="#0B0E0D"/>
+  <g transform="translate(4.5 4.5) scale(0.86)">
+    <path d="M45.34 10.52A25 25 0 1 0 54.49 22.45L45.67 27.88A15 15 0 1 1 37.81 17.63Z" fill="url(#qeris-metal)"/>
+    <path d="M35.4 32.6L44.6 32.2L61 55.2L55.2 61.2L49 55.2Z" fill="url(#qeris-metal)"/>
+    <path d="M35.4 32.6L40.2 32.4L56.2 56.4L55.2 61.2L49 55.2Z" fill="url(#qeris-champagne)"/>
+    <path d="M43.9 32.2L46.6 32.1L59.6 52.6L58.3 54.4Z" fill="#0B0E0D" opacity="0.82"/>
+  </g>
+</svg>

@@ -7,8 +7,8 @@ export const DEFAULT_COMPANY_NAME = "[COMPANY_NAME]";
 
 export const SITE_NAV = [
   { label: "Home", href: "/" },
-  { label: "Services", href: "/services" },
-  { label: "Our Work", href: "/work" },
+  { label: "Capabilities", href: "/services" },
+  { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Insights", href: "/insights" },
   { label: "Contact", href: "/contact" },

@@ -1,0 +1,26 @@
+{
+  "name": "@company/worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "start": "wrangler dev --port 8787",
+    "db:migrate:local": "wrangler d1 migrations apply company-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply company-db --remote",
+    "db:seed:local": "wrangler d1 execute company-db --local --file=seed/dev_seed.sql",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "dependencies": {
+    "@company/shared": "*",
+    "jose": "^6.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "5.9.3",
+    "vitest": "^4.1.12",
+    "wrangler": "4.177.0",
+    "@cloudflare/vitest-plugin": "^1.13.2"
+  }
+}

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="QERIS monogram">
+  <defs>
+    <linearGradient id="qeris-metal" x1="7" y1="4" x2="58" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DCC191"/>
+      <stop offset="0.24" stop-color="#B08A52"/>
+      <stop offset="0.46" stop-color="#8C6A3C"/>
+      <stop offset="0.68" stop-color="#4F8E82"/>
+      <stop offset="0.86" stop-color="#7E939D"/>
+      <stop offset="1" stop-color="#DCC191"/>
+    </linearGradient>
+    <linearGradient id="qeris-champagne" x1="34" y1="32" x2="62" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1DDB8"/>
+      <stop offset="0.55" stop-color="#DCC191"/>
+      <stop offset="1" stop-color="#8C6A3C"/>
+    </linearGradient>
+    <linearGradient id="qeris-shade" x1="10" y1="10" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3F423C"/>
+      <stop offset="1" stop-color="#141714"/>
+    </linearGradient>
+  </defs>
+  <!-- Architectural Q ring: one continuous metallic band with angled cuts and a controlled gap (top right). -->
+  <path d="M45.34 10.52A25 25 0 1 0 54.49 22.45L45.67 27.88A15 15 0 1 1 37.81 17.63Z" fill="url(#qeris-metal)"/>
+  <!-- Inner bevel shadow: suggests a machined inner wall without adding visual noise. -->
+  <path d="M39.42 15.2A17.2 17.2 0 0 0 17.1 19.4A16.1 16.1 0 0 1 39.42 15.2Z" fill="url(#qeris-shade)" opacity="0.55"/>
+  <!-- Q tail: tapered blade emerging from the counterform and cutting past the ring. -->
+  <path d="M35.4 32.6L44.6 32.2L61 55.2L55.2 61.2L49 55.2Z" fill="url(#qeris-metal)"/>
+  <!-- Champagne inlay: the lit facet along the tail's lower edge. -->
+  <path d="M35.4 32.6L40.2 32.4L56.2 56.4L55.2 61.2L49 55.2Z" fill="url(#qeris-champagne)"/>
+  <!-- Counterform cut: a dark wedge that separates the tail from the ring at the crossing. -->
+  <path d="M43.9 32.2L46.6 32.1L59.6 52.6L58.3 54.4Z" fill="#0B0E0D" opacity="0.82"/>
+  <!-- Fine champagne seam at the left cut: controlled asymmetry, legible at 32px and above. -->
+  <path d="M8.17 22.57L10.54 18.48L12.9 19.84L10.54 23.94Z" fill="url(#qeris-champagne)" opacity="0.9"/>
+</svg>
